@@ -1,0 +1,21 @@
+#navbarNavDropdown {
+    justify-content: end;
+}
+
+.on-this-page-list {
+    padding: 0%;
+    list-style: none;
+    padding: 1em;
+    background: rgb(240, 240, 240);
+    margin: 3px 0;
+    border-radius: 9px;
+}
+
+.on-this-page-list-item a {
+    text-decoration: none;
+    font-size: 14px;
+    color: black;
+    padding: 2px;
+    padding-left: 9px;
+    border-left: 2px solid rgb(190, 190, 190);
+}
