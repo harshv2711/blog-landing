@@ -19,3 +19,21 @@
     padding-left: 9px;
     border-left: 2px solid rgb(190, 190, 190);
 }
+
+  /* Default: show desktop, hide mobile */
+    .desktop-banner {
+      display: block;
+    }
+    .mobile-banner {
+      display: none;
+    }
+
+    /* When screen width is 768px or smaller → show mobile, hide desktop */
+    @media (max-width: 768px) {
+      .desktop-banner {
+        display: none;
+      }
+      .mobile-banner {
+        display: block;
+      }
+    }
